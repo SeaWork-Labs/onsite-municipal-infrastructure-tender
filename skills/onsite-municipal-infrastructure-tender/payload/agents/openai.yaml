@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "区内市政配套设施工程招投标"
+display_name_en: "On-site Municipal Infrastructure Tenders"
+short_description: "区内市政配套首页快查，区分道路管网站房与综合包，按需核验红线界面，半年分析披露样本"
+description: "查询项目、园区或小区范围内市政配套设施工程招中标线索，区分道路管网、站房设施、设备供装、设计运维及综合包。默认近30天第1页，按需核验区内红线范围、专业界面、接驳移交及资格原文；分析默认近6个月，不把行政区内项目、红线外市政或总包内含当独立可参与商机。"
+default_prompt: "使用 $onsite-municipal-infrastructure-tender 查询区内市政配套设施工程招投标，默认全国近30天第1页，区分道路管网、配套站房与综合包；按需核验红线范围和接驳移交，分析默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天区内市政配套设施工程招投标，先展示第1页，区分道路管网、配套站房与综合包，列出区内范围依据和待核验项。"
+- "核验我提供的区内配套公告，整理红线内外、道路管网及站房范围、专业界面、接驳移交和资格要求，不补造工程量、技术参数或资格结论。"
+- "分析区内市政配套设施工程招中标情况，未指定时间时默认近6个月，分列专业、工程设备及综合包金额，说明样本覆盖和计价口径，再考虑是否扩展历史范围。"
+examples_en:
+- "Find on-site municipal infrastructure notices and awards in Jiangsu from the past 30 days, starting with page one and distinguishing roads, utility networks, facility buildings and bundled contracts, with evidence of site scope and unverified items."
+- "Check my on-site infrastructure notice for site boundaries, road and utility network scope, facility buildings, trade interfaces, connections, handover and stated qualifications without inventing quantities, technical parameters or eligibility conclusions."
+- "Analyze on-site municipal infrastructure procurement, defaulting to the past six calendar months when unspecified, separating trades, works, equipment and bundled amounts and disclosing sample and pricing limitations before offering a longer period."
+interface:
+  display_name: "区内市政配套设施工程招投标"
+  short_description: "区内市政配套首页快查，区分道路管网站房与综合包，按需核验红线界面，半年分析披露样本"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $onsite-municipal-infrastructure-tender 查询区内市政配套设施工程招投标，默认全国近30天第1页，区分道路管网、配套站房与综合包；按需核验红线范围和接驳移交，分析默认近6个月并说明样本限制。"
